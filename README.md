@@ -1,4 +1,4 @@
-# Data Diversity Drives the Emergence of Symbolic Mechanisms Supporting Abstract Reasoning
+# What Drives the Emergence of Symbolic Mechanisms in Large Language Models?
 
 Code for the paper. It covers the full pipeline: generating the in-context rule datasets, training the
 models, and measuring the symbolic mechanism with the concept intervention (flip rate).
