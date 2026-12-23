@@ -1,0 +1,6 @@
+torch>=2.1
+transformers>=4.56,<5
+datasets>=2.14
+accelerate>=0.26
+safetensors
+numpy
